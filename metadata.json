@@ -1,0 +1,6 @@
+{
+  "name": "Meridian",
+  "description": "AI-powered student career discovery and personalized roadmap planner tailored to interests, education, strengths, and goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
